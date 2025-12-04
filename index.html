@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Physical Computing Fall 2025</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<style>
+body,h1,h2,h3,h4,h5 {
+  font-family: "Poppins", sans-serif
+  }
+body {
+  font-size:16px;
+  }
+h1 { 
+  font-size:30px;
+  }
+h2 {
+  font-size:25px;
+  }
+  h3 {
+  font-size:18px;
+  }
+img {
+  width: 100%;
+  height: 100%;
+}
+.grid {
+  display: inline-grid;
+  grid-template-columns: auto auto auto auto auto;;
+}
+.w3-half img{
+  margin-bottom:-6px;
+  margin-top:16px;
+  opacity:0.8;
+  cursor:pointer
+  } */
+.w3-half img:hover{
+  opacity:1
+  }
+
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9 Aspect Ratio (divide 9 by 16 = 0.5625) */
+}
+.responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+</style>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-light-grey w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:200px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-display-topleft" style="display:none;font-size:22px"></a>
+  <div class="w3-container">
+    <h3 class="w3-padding-64"><b>IXD<br>DESN 30146<br>Fall 2025</b></h3>
+  </div>
+  <div class="w3-bar-block">
+    <a href="#Home" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+    <a href="#Module2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Module 2</a> 
+    <a href="#Workshop1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 1</a> 
+    <a href="#Workshop2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 2</a>
+    <a href="#Activity1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Activity 1</a> 
+    <a href="#Activity2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Activity 2</a>
+    <a href="#AdditionalResearch" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Additional Research or Workshops</a>
+    <a href="#Project2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Project 2 Prototype</a> 
+  </div>
+</nav>
+
+<!-- Top menu on small screens
+<header class="w3-container w3-top w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-red w3-margin-right" onclick="w3_open()">☰</a>
+  <span>Menu</span>
+</header> -->
+
+<!-- 
+  if you want to link your image to a video use one of the following alt links as an example:
+
+  alt="test1Lorem ipsum dolor sit amet, consectetur adipiscing elit test1Lorem ipsum dolor sit amet, consectetur adipiscing elit <a href='https://www.youtube.com/embed/tgbNymZ7vqY' target='_blank'><p>Project Video Link</p></a>"> 
+  alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit <div class='container'><iframe class='responsive-iframe' src='https://www.youtube.com/embed/tgbNymZ7vqY'></iframe></div>">
+
+-->
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:220px;margin-right:20px">
+
+  <!-- Header -->
+  <div class="w3-container" style="margin-top:80px" id="default">
+    <h1 class="w3-jumbo" id="Home"><b>Module 2 Activity Research</b></h1>
+    <h1 class="w3-xxxlarge w3-text-blue"><b>Weekly Activity Template</b></h1>
+      <h1 class="w3-xxxlarge w3-text-blue"><b>Haniya Butt</b></h1>
+    <hr style="width:50px;border:5px solid grey" class="w3-round">
+  </div>
+  <!-- Boilerplate -->
+  <div id="Module2" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 2</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Module 2</h2>
+    <h3>Group Project made with in collaboration with Ada Walia and Gloria Alejandra Flores
+    </h3>
+  </div>
+  
+  <!-- Project 1 Photo grid (modal) -->
+  <div id="Workshop1" >
+    <h2>Workshop 1 Geurilla Prototyping I</h2>
+    <div class="grid">
+      <img src="images/Workshop1/work1.png" style="width:100%" onclick="onClick(this)" alt="Initial cutting of all the pieces needed for our first prototype"> 
+      <img src="images/Workshop1/work2.png" style="width:100%" onclick="onClick(this)" alt="First prototype of phone holder, helped get a better feel of the structure as we found the instructions unclear. We also made this to figure out how exactly it supported the phone. Grasping the physicality of the object helped deepen our understanding on the prototype tutorial">
+      <img src="images/Workshop1/work3.png" style="width:100%" onclick="onClick(this)" alt="Cutting up the structure of a second prototype. This was would be our final one. ">
+      <img src="images/Workshop1/work4.png" style="width:100%" onclick="onClick(this)" alt="The first prototype lined up next to the second one, we found the original prototype less sturdy, so we added extra support by covering all sides with cardboard. ">
+      <img src="images/Workshop1/work5.png" style="width:100%" onclick="onClick(this)" alt="Final prototype, it’s able to hold our phone without the fear of it possibly folding under the weight of it.">
+    </div>
+  </div>
+  
+  <div id="Workshop2" class="w3-row-padding">
+    <h2>Workshop 2 Geurilla Prototyping II</h2>
+    <div class="grid">
+      <img src="images/Workshop2/gen.png" style="width:100%" onclick="onClick(this)" alt="Group Idea Generation">
+      <img src="images/Workshop2/gen1.png" style="width:100%" onclick="onClick(this)" alt="Askinf for feedback from peers; taking notes">
+      <img src="images/Workshop2/gen2.png" style="width:100%" onclick="onClick(this)" alt="First rapid design sketch we did">
+      <img src="images/Workshop2/workshopgif.gif" style="width:100%" onclick="onClick(this)" alt="Guerilla Prototype, this was made in less than 5 minutes">
+      <img src="images/Workshop2/genlast.png" style="width:100%" onclick="onClick(this)" alt="Construction, Fabrication & Make of the Prototype">
+    </div>
+  </div>
+  
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="Activity1" >
+    <h2>Activity 1: My Resarch</h2>
+    <div class="grid">
+      <img src="images/Activity1/phot1.gif" style="width:100%" onclick="onClick(this)" alt="Here we used what we learned in the Projection Mapping with TD workshop to create a square, add a constant top (make the color blue) and then add a noise effect."> 
+      <img src="images/Activity1/act2.png" style="width:100%" onclick="onClick(this)" alt="Using the Freeform tool, we shaped the square into a more organic lake form to resemble a pond.">
+      <img src="images/Activity1/phot2.gif" style="width:100%" onclick="onClick(this)" alt="Here we inputted the same noise from step 1 to the free form lake shape. ">
+      <img src="images/Activity1/phot3.gif" style="width:100%" onclick="onClick(this)" alt="We experimented with the noise node settings. We adjusted parameters like frequency and amplitude to explore different water looks. ">
+      <img src="images/Activity1/act5.png" style="width:100%" onclick="onClick(this)" alt="Here we’re using the over function and movie file in we added a lily pad found from adobe stock and added it in movie file in. ">
+    </div>
+  </div>
+
+  <div id="Activity2" class="w3-row-padding">
+    <h2>Activity 2: My Reearch</h2>
+    <div class="grid">
+      <img src="images/Activity2/tac.png" style="width:100%" onclick="onClick(this)" alt="We replicated the class activity on how to make the connection for the capacitive touch sensors in the Arduino and the breadboard.">
+      <img src="images/Activity2/tac2.png" style="width:100%" onclick="onClick(this)" alt="We took the code used in class for the ProtoPie - Touch Designer activity and threw it to AI to adapt it to work for capacitive touch sensors.">
+      <img src="images/Activity2/tac3.gif" style="width:100%" onclick="onClick(this)" alt="We ran the code using the CapacitiveSensor library, and tested the sensors by touching them, observing the change from  0 to 1.">
+      <img src="images/Activity2/tac4.png" style="width:100%" onclick="onClick(this)" alt="We forgot the detailed steps we made in class on how to connect the Arduino to TouchDesigner, so we decided to search for a YouTube video that could explain the process.">
+      <img src="images/Activity2/tac5.gif" style="width:100%" onclick="onClick(this)" alt="We succeeded connecting the capacitive touch sensor to TD. Here we are testing the sensor observing the 0 and 1 change on  TD’s serial operator.">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="AdditionalResearch" class="w3-row-padding">
+    <h2>Additional Research or Workshops</h2>
+    <div class="grid">
+      <img src="images/AdditionalResearch/ex1.png" style="width:100%" onclick="onClick(this)" alt="testing out touch designer projection for the first time">
+      <img src="images/AdditionalResearch/ex2.png" style="width:100%" onclick="onClick(this)" alt="Projection mapping onto the wall">
+      <img src="images/AdditionalResearch/ex3.png" style="width:100%" onclick="onClick(this)" alt="Trying to make it look more like water; color manipulation">
+      <img src="images/AdditionalResearch/ex4.png" style="width:100%" onclick="onClick(this)" alt="Capacitive Touch Sensor on our own">
+      <img src="images/AdditionalResearch/ex5.png" style="width:100%" onclick="onClick(this)" alt="Rigging sensor to button">
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+  <!-- Boilerplate -->
+  <div id="Project2" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 2</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Project 2 Prototype</h2>
+    <p>A lake installation that simulates interaction with the body of water in ways one cannot replicate in real life. An interactive experience where an individual is placed in a relaxed, meditative environment where they are able to walk on water and simulate sound and effects based on their movement.
+    </p>
+  <iframe
+  class="final-video-frame"
+  src="https://drive.google.com/file/d/123uM9n0qNak0Hkhn4fvwg8BFhuo0t21P/preview"
+  frameborder="0"
+  allow="autoplay"
+  allowfullscreen>
+</iframe>
+
+   <!-- Modal for full size images on click-->
+   <div id="modal01" class="w3-modal w3-grey" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-center w3-transparent" style ="padding:20px">
+      <img id="img01" class="w3-image">
+      <h2 id="caption"></h2>
+
+      <!-- <div id="urLink"></div> -->
+      <!-- <a id="urLink" class="container"><iframe class="responsive-iframe"></iframe></a> -->
+    <!-- </div> -->
+  </div>
+<!-- End page content -->
+</div>
+
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-opacity">w3.css</a></p></div>
+
+<script>
+
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+
+  // var captionUrl = document.getElementById("urLink");
+  // captionUrl.innerHTML = element.url;
+
+  //document.getElementById("urLink").src = element.url;
+}
+</script>
+
+</body>
+</html>
